@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raka Adiyatma — Portofolio Cybersecurity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand"><span class="dot"></span> raka@portfolio</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">tentang</a>
+      <a href="#skills">keahlian</a>
+      <a href="#ctf">ctf-log</a>
+      <a href="#writeups">write-up</a>
+      <a href="#cert">sertifikasi</a>
+      <a href="#contact">kontak</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu">menu</button>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <div class="hero-kicker"><span class="path">~/</span>whoami</div>
+    <h1 class="hero-title" id="heroTitle"></h1>
+    <p class="hero-sub">
+      Mahasiswa Teknik Informatika yang menghabiskan akhir pekan memecahkan CTF challenge — dari web exploitation
+      sampai forensics. Sedang mencari kesempatan magang di tim security untuk belajar dari kasus nyata.
+    </p>
+    <div class="hero-cta">
+      <a href="#ctf" class="btn btn-primary">Lihat rekam jejak CTF</a>
+      <a href="#contact" class="btn btn-ghost">Hubungi saya</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">14</div>
+        <div class="stat-label">CTF diikuti</div>
+      </div>
+      <div>
+        <div class="stat-num">37</div>
+        <div class="stat-label">Challenge terpecahkan</div>
+      </div>
+      <div>
+        <div class="stat-num">Top 15%</div>
+        <div class="stat-label">Peringkat terbaik</div>
+      </div>
+      <div>
+        <div class="stat-num">8 bln</div>
+        <div class="stat-label">Aktif belajar security</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="about">
+    <div class="panel-bar"><span class="path">~/about</span> <span>cat bio.txt</span></div>
+    <div class="panel-body">
+      <h2 class="section-title">Tentang saya</h2>
+      <p class="body-text">
+        Nama saya Raka Adiyatma, mahasiswa semester 6 jurusan Teknik Informatika. Saya mulai serius belajar keamanan
+        siber sejak ikut CTF kampus pertama kali dan langsung tertarik pada bagaimana sebuah sistem bisa ditembus —
+        lalu bagaimana cara menutup celahnya.
+      </p>
+      <p class="body-text">
+        Sejak itu saya rutin mengikuti CTF online (kebanyakan kategori web dan forensics), belajar lewat TryHackMe
+        dan Hack The Box, serta menulis ulang setiap penyelesaian sebagai write-up supaya paham betul akar
+        masalahnya, bukan sekadar menemukan flag.
+      </p>
+      <p class="body-text">
+        Saat ini saya sedang mencari magang di tim security — baik itu SOC, penetration testing, maupun application
+        security — untuk mulai belajar menangani kasus nyata di luar lingkungan lab.
+      </p>
+    </div>
+  </section>
+
+  <section class="panel" id="skills">
+    <div class="panel-bar"><span class="path">~/skills</span> ls -la</div>
+    <div class="panel-body">
+      <h2 class="section-title">Keahlian</h2>
+      <p class="section-desc">Area yang paling sering saya latih lewat CTF dan pembelajaran mandiri.</p>
+
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h3>Web Exploitation</h3>
+          <ul>
+            <li>SQL injection & auth bypass</li>
+            <li>IDOR dan broken access control</li>
+            <li>XSS dasar hingga menengah</li>
+            <li>Analisis request dengan Burp Suite</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Forensics</h3>
+          <ul>
+            <li>Analisis file & metadata</li>
+            <li>Steganografi dasar</li>
+            <li>Packet capture dengan Wireshark</li>
+            <li>Recovery data sederhana</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Cryptography</h3>
+          <ul>
+            <li>Klasik cipher & encoding</li>
+            <li>RSA dasar (small exponent, common modulus)</li>
+            <li>Hash cracking dengan wordlist</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Fundamental</h3>
+          <ul>
+            <li>Jaringan (TCP/IP, subnetting)</li>
+            <li>Linux & scripting Bash dasar</li>
+            <li>Python untuk otomasi & solving script</li>
+            <li>Konsep dasar reverse engineering</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tools-row">
+        <span class="tool-tag">Burp Suite</span>
+        <span class="tool-tag">Wireshark</span>
+        <span class="tool-tag">nmap</span>
+        <span class="tool-tag">Ghidra</span>
+        <span class="tool-tag">CyberChef</span>
+        <span class="tool-tag">John the Ripper</span>
+        <span class="tool-tag">Python</span>
+        <span class="tool-tag">Kali Linux</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="ctf">
+    <div class="panel-bar"><span class="path">~/ctf-log</span> tail -f history.log</div>
+    <div class="panel-body">
+      <h2 class="section-title">Rekam jejak CTF</h2>
+      <p class="section-desc">Kompetisi yang pernah saya ikuti, kategori yang dikerjakan, dan hasilnya.</p>
+
+      <table class="ctf-log">
+        <thead>
+          <tr><th>Event</th><th>Kategori</th><th>Peran</th><th>Hasil</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Event">ITSEC Campus CTF 2026</td>
+            <td data-label="Kategori"><span class="cat-tag">Web · Forensics</span></td>
+            <td data-label="Peran">Tim (3 orang)</td>
+            <td data-label="Hasil"><span class="result solved">Peringkat 9 dari 120 tim</span></td>
+          </tr>
+          <tr>
+            <td data-label="Event">UMD CTF Quals 2025</td>
+            <td data-label="Kategori"><span class="cat-tag">Web</span></td>
+            <td data-label="Peran">Individu</td>
+            <td data-label="Hasil"><span class="result solved">5/8 challenge terpecahkan</span></td>
+          </tr>
+          <tr>
+            <td data-label="Event">Politeknik Security Fest</td>
+            <td data-label="Kategori"><span class="cat-tag">Crypto · Forensics</span></td>
+            <td data-label="Peran">Tim (2 orang)</td>
+            <td data-label="Hasil"><span class="result solved">Peringkat 3</span></td>
+          </tr>
+          <tr>
+            <td data-label="Event">picoCTF 2025</td>
+            <td data-label="Kategori"><span class="cat-tag">General Skills</span></td>
+            <td data-label="Peran">Individu</td>
+            <td data-label="Hasil"><span class="result solved">32/40 challenge terpecahkan</span></td>
+          </tr>
+          <tr>
+            <td data-label="Event">HackTheBox Season 5</td>
+            <td data-label="Kategori"><span class="cat-tag">Pwn · Web</span></td>
+            <td data-label="Peran">Individu</td>
+            <td data-label="Hasil"><span class="result progress">Sedang berjalan</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" id="writeups">
+    <div class="panel-bar"><span class="path">~/writeups</span> find . -name "*.md"</div>
+    <div class="panel-body">
+      <h2 class="section-title">Write-up & proyek</h2>
+      <p class="section-desc">Sebagian penyelesaian yang saya tulis ulang secara detail untuk dipelajari kembali.</p>
+
+      <div class="card-grid">
+        <a href="#" class="wcard">
+          <div class="wcard-top">
+            <h3>Bypass login lewat SQL injection blind</h3>
+            <span class="cat-tag">Web</span>
+          </div>
+          <p>Menemukan celah pada form login yang tidak melakukan sanitasi input, lalu mengekstrak data lewat teknik boolean-based blind injection.</p>
+        </a>
+        <a href="#" class="wcard">
+          <div class="wcard-top">
+            <h3>Menyembunyikan pesan di file gambar</h3>
+            <span class="cat-tag">Forensics</span>
+          </div>
+          <p>Analisis file PNG dengan metadata mencurigakan, ekstraksi payload tersembunyi menggunakan kombinasi exiftool dan analisis byte manual.</p>
+        </a>
+        <a href="#" class="wcard">
+          <div class="wcard-top">
+            <h3>Memecahkan RSA dengan exponent kecil</h3>
+            <span class="cat-tag">Crypto</span>
+          </div>
+          <p>Studi kasus RSA dengan e=3 tanpa padding, diselesaikan dengan cube root attack menggunakan Python dan library sympy.</p>
+        </a>
+        <a href="#" class="wcard">
+          <div class="wcard-top">
+            <h3>Scanner subdomain sederhana</h3>
+            <span class="cat-tag">Tooling</span>
+          </div>
+          <p>Skrip Python kecil untuk reconnaissance subdomain, dibuat sebagai latihan sebelum mengerjakan challenge web di CTF.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="cert">
+    <div class="panel-bar"><span class="path">~/certifications</span> ls -la</div>
+    <div class="panel-body">
+      <h2 class="section-title">Sertifikasi & pembelajaran</h2>
+      <p class="section-desc">Jalur belajar terstruktur yang sedang dan sudah saya selesaikan.</p>
+
+      <div class="cert-list">
+        <div class="cert-row">
+          <span class="cert-name">TryHackMe — Jr Penetration Tester Path</span>
+          <span class="cert-meta">Selesai · 2025</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-name">Hack The Box — Starting Point</span>
+          <span class="cert-meta">Selesai · 2025</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-name">Cisco Introduction to Cybersecurity</span>
+          <span class="cert-meta">Selesai · 2024</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-name">TryHackMe — Web Fundamentals</span>
+          <span class="cert-meta">Sedang berjalan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel cta-panel">
+    <div class="panel-bar"><span class="path">~/status</span> cat availability.txt</div>
+    <div class="panel-body">
+      <span class="avail-badge"><span class="dot"></span> Terbuka untuk magang</span>
+      <h2 class="cta-title">Sedang mencari kesempatan magang di tim security.</h2>
+      <p class="cta-sub">
+        Tertarik pada posisi SOC analyst, application security, atau penetration testing. Siap belajar cepat,
+        terbiasa bekerja dengan dokumentasi, dan aktif mengasah kemampuan lewat CTF setiap minggu.
+      </p>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-primary">Unduh CV</a>
+        <a href="#contact" class="btn btn-ghost">Hubungi saya</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="contact">
+    <div class="panel-bar"><span class="path">~/contact</span> cat info.txt</div>
+    <div class="panel-body">
+      <h2 class="section-title">Kontak</h2>
+      <p class="section-desc">Cara tercepat menghubungi saya untuk diskusi magang atau kolaborasi CTF.</p>
+
+      <div class="contact-grid">
+        <a href="mailto:raka.adiyatma@email.com" class="contact-item">
+          <div class="label">email</div>
+          <div class="value">raka.adiyatma@email.com</div>
+        </a>
+        <a href="#" class="contact-item">
+          <div class="label">github</div>
+          <div class="value">github.com/rakaadi</div>
+        </a>
+        <a href="#" class="contact-item">
+          <div class="label">linkedin</div>
+          <div class="value">linkedin.com/in/rakaadiyatma</div>
+        </a>
+        <a href="#" class="contact-item">
+          <div class="label">ctftime</div>
+          <div class="value">ctftime.org/user/rakaadi</div>
+        </a>
+        <a href="#" class="contact-item">
+          <div class="label">tryhackme</div>
+          <div class="value">tryhackme.com/p/rakaadi</div>
+        </a>
+        <a href="#" class="contact-item">
+          <div class="label">domisili</div>
+          <div class="value">Semarang, Indonesia</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Raka Adiyatma. Dibuat untuk keperluan portofolio magang.</p>
+</footer>
+
+<script>
+  // Typing effect on hero title
+  (function(){
+    var el = document.getElementById('heroTitle');
+    var text = "Raka Adiyatma — belajar menembus sistem untuk menutup celahnya.";
+    var i = 0;
+    var cursor = document.createElement('span');
+    cursor.id = 'typed-cursor';
+    cursor.textContent = '\u00A0';
+
+    function step(){
+      if(i <= text.length){
+        el.textContent = text.slice(0, i);
+        el.appendChild(cursor);
+        i++;
+        setTimeout(step, 22);
+      }
+    }
+
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      el.textContent = text;
+    } else {
+      step();
+    }
+  })();
+
+  // Mobile nav toggle
+  (function(){
+    var btn = document.getElementById('navToggle');
+    var links = document.getElementById('navLinks');
+    btn.addEventListener('click', function(){
+      links.classList.toggle('open');
+    });
+    links.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){ links.classList.remove('open'); });
+    });
+  })();
+</script>
+
+</body>
+</html>
